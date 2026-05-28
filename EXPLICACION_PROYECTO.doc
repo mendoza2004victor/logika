@@ -1,0 +1,61 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+    <meta charset='utf-8'>
+    <title>Explicación Proyecto LÓGIKA Lexer</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        h1 { color: #1e293b; border-bottom: 2px solid #3b82f6; padding-bottom: 5px; }
+        h2 { color: #2563eb; margin-top: 25px; border-bottom: 1px solid #e2e8f0; }
+        h3 { color: #475569; margin-top: 20px; }
+        code { background-color: #f1f5f9; padding: 2px 4px; border-radius: 4px; font-family: Consolas, monospace; }
+        pre { background-color: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid #e2e8f0; font-family: Consolas, monospace; }
+        .ficha { background-color: #f0f9ff; padding: 15px; border-left: 5px solid #0ea5e9; margin: 20px 0; }
+        .guia { background-color: #ecfdf5; padding: 15px; border-left: 5px solid #10b981; margin: 20px 0; }
+        .prompt { background-color: #fdf2f8; padding: 15px; border-left: 5px solid #db2777; font-style: italic; }
+        .footer { margin-top: 50px; font-size: 0.8em; color: #94a3b8; text-align: center; }
+    </style>
+</head>
+<body>
+    <h1>Guía de Exposición: Proyecto LÓGIKA</h1>
+    <p>Este documento contiene la estructura lógica para exponer el funcionamiento del analizador léxico, sintáctico y semántico del lenguaje LÓGIKA.</p>
+
+    <div class="guia">
+        <h2>🚀 ¿Cómo explicar el proyecto en la clase?</h2>
+        <p>Divide tu presentación en las 3 fases fundamentales que implementamos:</p>
+        
+        <h3>1. Fase Léxica (Lexer)</h3>
+        <p><strong>Explicación:</strong> Es el proceso de convertir el texto en "Tokens" (unidades con significado). Usamos Expresiones Regulares para identificar palabras clave, números y símbolos.</p>
+        
+        <h3>2. Fase Sintáctica (Parser)</h3>
+        <p><strong>Explicación:</strong> Aquí validamos la gramática. El programa revisa que las sentencias sigan un orden lógico (ej: <code>tipo variable = valor;</code>). Si falta un punto y coma o un valor, el Parser lo detecta.</p>
+        
+        <h3>3. Fase Semántica (Contexto)</h3>
+        <p><strong>Explicación:</strong> Es la fase de mayor nivel. Validamos si hay concordancia de tipos (no sumar texto con números) y si las variables fueron declaradas antes de ser usadas.</p>
+    </div>
+
+    <div class="ficha">
+        <h2>🛠️ Ficha Técnica</h2>
+        <ul>
+            <li><strong>Stack:</strong> React 18 (Vite) + Tailwind CSS.</li>
+            <li><strong>Lógica:</strong> Analizador Sintáctico Descendente y Tabla de Símbolos.</li>
+        </ul>
+    </div>
+
+    <h2>📝 Ejemplos para la Exposición</h2>
+    <p>Diferencia estos 3 errores durante tu presentación para lucirte:</p>
+    <ul>
+        <li><strong>Léxico:</strong> Escribe <code>$variable</code> (El símbolo $ no está permitido).</li>
+        <li><strong>Sintáctico:</strong> Escribe <code>entero x = ;</code> (Falta el valor).</li>
+        <li><strong>Semántico:</strong> Escribe <code>entero x = "hola";</code> (Tipo incorrecto).</li>
+    </ul>
+
+    <h2> Instrucciones para Generar Diapositivas con IA</h2>
+    <div class="prompt">
+        <p>"Actúa como un experto en compiladores. Mi proyecto implementa análisis Léxico, Sintáctico y Semántico. Genera un guion de 5 diapositivas resaltando la modernidad de la interfaz en React y la precisión de la detección de errores en el lenguaje LÓGIKA."</p>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 LÓGIKA Project - Desarrollado para Análisis de Lenguajes</p>
+    </div>
+</body>
+</html>
